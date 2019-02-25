@@ -17,7 +17,7 @@
 <div class="highlight highlight-source-js"><pre>npm install</pre></div>
 <ol start="4">
 <li>
-<p>Altere o arquivo <strong>.env</strong> e coloque as credenciais do Watson Assistant, <strong>username</strong> e <strong>password</strong>, e o workspace_id</p>
+<p>Altere o arquivo <strong>app.js</strong> e coloque as credenciais do Watson Assistant, <strong>username</strong> e <strong>password</strong>, e o workspace_id</p>
 </li>
 <li>
 <p>Execute o comando abaixo para subir o servidor Node.js</p>
